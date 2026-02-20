@@ -1,0 +1,4 @@
+Starting extraction...
+Number of pages: 1
+Page 1 has no text.
+Finished extracting text to pdf_content.txt
